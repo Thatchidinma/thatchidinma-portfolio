@@ -1,6 +1,6 @@
 import { StaticImageData } from "next/image";
 import GradificImg from "../../public/gradific_img.png";
-import NwahiaImg from "../../public/nwahia-img.jpg";
+import NwahiaImg from "../../public/nwahia-img.png";
 import type { ComponentType, SVGProps } from "react";
 import HTMLIcon from "@/components/icons/Html";
 import CSSIcon from "@/components/icons/CSSIcon";
@@ -19,6 +19,8 @@ import PostgresIcon from "@/components/icons/PostgresIcon";
 import SqlIcon from "@/components/icons/SqlIcon";
 import ExpressIcon from "@/components/icons/ExpressIcon";
 import AwsIcon from "@/components/icons/AwsIcon";
+import RenovaImg from "../../public/renova-img.png"
+import CommunityShieldImg from "../../public/communityshield-img.png"
 
 export const statement =
   "A Frontend engineer with a particular interest in making things simple and automating daily tasks.";
@@ -95,7 +97,7 @@ export const projects: Project[] = [
     description:
       "Renova Africa connects individuals, businesses, recyclers, NGOs, and sustainability partners in one digital ecosystem, transforming waste into value through seamless collection, trading, recycling, and measurable environmental impact.",
     gradient: "linear-gradient(145deg,#2c2b29,#6a6761)",
-    img: "",
+    img: RenovaImg,
   },
   {
     title: "Community Shield africa",
@@ -105,7 +107,7 @@ export const projects: Project[] = [
     description:
       "Community Shield is an integrated Security Coordination and Incident Management Platform designed to modernize how gated communities, residential estates, and corporate compounds manage safety, access control, and emergency response.",
     gradient: "linear-gradient(145deg,#55524c,#191917)",
-    img: "",
+    img: CommunityShieldImg,
   },
   {
     title: "Gradific",
