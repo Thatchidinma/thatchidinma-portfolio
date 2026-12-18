@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root { --bg:#efeeea; --fg:#111; --mut:#7d7b76; --line:#d9d8d3; --dim:#cfcdc8; --foot:#111; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0f0f0e; --fg:#efeeea; --mut:#8c8a85; --line:#2b2b29; --dim:#3a3a38; --foot:#000; }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-mut: var(--mut);
+  --color-line: var(--line);
+  --color-dim: var(--dim);
+  --color-foot: var(--foot);
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+}
+
+@keyframes rise { to { transform: none; } }
+.hero-letter {
+  transform: translateY(110%);
+  animation: rise 1s cubic-bezier(.2, .8, .2, 1) forwards;
+  animation-delay: calc(var(--i) * 45ms + .25s);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-letter { animation: none; transform: none; }
+}
