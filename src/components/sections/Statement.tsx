@@ -25,7 +25,7 @@ export function Statement() {
 
   return (
     <section ref={section} className="h-[260vh] relative">
-      <div className="sticky top-0 grid h-screen place-items-center px-[8vw] text-center text-[clamp(1.6rem,3.1vw,3.75rem)] font-medium leading-[1.15] tracking-[-.035em]">
+      <div className="sticky top-0 grid h-dvh place-items-center px-[8vw] text-center text-[clamp(1.6rem,3.1vw,3.75rem)] font-medium leading-[1.15] tracking-[-.035em]">
         <p className="max-w-[20em]">
           {words.map((w, i) => (
             <span

@@ -45,7 +45,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative grid h-screen min-h-140 place-items-center px-[5vw] pb-[6vh]"
+      className="relative grid h-dvh min-h-140 place-items-center px-[5vw] pb-[6vh]"
     >
       <div ref={title} className="will-change-transform relative">
         <HeroTitle />

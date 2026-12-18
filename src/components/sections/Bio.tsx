@@ -8,7 +8,7 @@ export function Bio() {
   return (
     <section
       id="bio"
-      className="grid min-h-screen gap-[3vw] px-[5vw] pb-[12vh] pt-[30vh] md:grid-cols-[1fr_1.15fr_1fr]"
+      className="grid min-h-dvh gap-[3vw] px-[5vw] pb-[12vh] pt-[30vh] md:grid-cols-[1fr_1.15fr_1fr]"
     >
       <Reveal blur className="flex flex-col justify-between max-md:gap-6">
         <SectionHeading className="font-medium!">Hi! 👋🏿</SectionHeading>
